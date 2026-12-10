@@ -33,16 +33,16 @@ function App() {
         aria-label="Student profiles"
       >
         <StudentProfileCard
-          name="Erdenetsogt Delgerbat"
-          studentId="202539430"
+          name="Ciana"
+          studentId="202455406"
           major="Computer Engineering"
           year={2}
           gpa="4.1"
         />
 
         <StudentProfileCard
-          name="Erdenesambuu"
-          studentId="202539462"
+          name="Janbuu"
+          studentId="202539670"
           major="Computer Engineering"
           year={2}
           gpa="4.0"
