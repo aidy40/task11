@@ -1,0 +1,363 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #101827;
+  color: #e5eaf3;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.7;
+}
+
+.app-container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+  padding: 65px 0;
+}
+
+.page-header {
+  margin-bottom: 38px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #29364a;
+}
+
+.eyebrow {
+  color: #38bdf8;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.page-header h1 {
+  margin: 10px 0;
+  color: #f8fafc;
+  font-size: clamp(34px, 5vw, 48px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  line-height: 1.2;
+}
+
+.subtitle {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.profile-card {
+  overflow: hidden;
+  padding: 24px;
+  border: 1px solid #29364a;
+  border-top: 4px solid #38bdf8;
+  border-radius: 14px;
+  background: #1b2738;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.profile-card:hover,
+.profile-person-card:hover,
+.content-card:hover,
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.3);
+}
+
+.card-header {
+  padding-bottom: 17px;
+  border-bottom: 1px solid #334155;
+}
+
+.student-name {
+  margin: 0 0 9px;
+  color: #f1f5f9;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.student-id {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.card-body {
+  padding-top: 13px;
+}
+
+.card-body p {
+  margin: 12px 0;
+  color: #b6c2d2;
+  font-size: 14px;
+}
+
+.card-body strong {
+  color: #38bdf8;
+}
+
+.practice-section {
+  margin-top: 55px;
+  padding-top: 30px;
+  border-top: 1px solid #29364a;
+}
+
+.practice-section h2 {
+  margin: 8px 0 22px;
+  color: #f1f5f9;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.profile-person-card {
+  width: 100%;
+  max-width: 350px;
+  padding: 24px;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  background: #1b2738;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.profile-avatar {
+  display: block;
+  width: 80px;
+  height: 80px;
+  margin-bottom: 16px;
+  border: 3px solid #38bdf8;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-person-card h2 {
+  margin: 0 0 5px;
+  color: #f1f5f9;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.profile-person-card p {
+  margin: 5px 0 12px;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.profile-person-card a {
+  color: #38bdf8;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.notification-section {
+  margin-top: 55px;
+  padding-top: 30px;
+  border-top: 1px solid #29364a;
+}
+
+.notification-section h2 {
+  margin: 8px 0 22px;
+  color: #f1f5f9;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.notification-list {
+  display: grid;
+  gap: 12px;
+  max-width: 700px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.notification-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px 20px;
+  border: 1px solid #334155;
+  border-left: 4px solid #64748b;
+  border-radius: 10px;
+  background: #1b2738;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.notification-icon {
+  flex-shrink: 0;
+  font-size: 18px;
+}
+
+.notification-item.success {
+  border-left-color: #22c55e;
+}
+
+.notification-item.warning {
+  border-left-color: #f59e0b;
+}
+
+.notification-item.info {
+  border-left-color: #38bdf8;
+}
+
+.content-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.content-card {
+  min-height: 190px;
+  padding: 24px;
+  border: 1px solid #334155;
+  border-left: 4px solid #38bdf8;
+  border-radius: 12px;
+  background: #1b2738;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.content-card h3 {
+  margin: 0 0 16px;
+  color: #f1f5f9;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.content-card p {
+  color: #b6c2d2;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.card-list {
+  padding-left: 20px;
+  color: #b6c2d2;
+  font-size: 14px;
+}
+
+.card-list li {
+  margin: 8px 0;
+}
+
+.course-intro {
+  margin: -10px 0 22px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.course-card {
+  padding: 22px;
+  border: 1px solid #334155;
+  border-top: 4px solid #38bdf8;
+  border-radius: 12px;
+  background: #1b2738;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.course-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.course-code {
+  color: #94a3b8;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.course-badge {
+  padding: 5px 11px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.course-badge.required {
+  background: #3b2532;
+  color: #fb7185;
+}
+
+.course-badge.elective {
+  background: #29364a;
+  color: #a5b4fc;
+}
+
+.course-card h3 {
+  margin: 0 0 18px;
+  color: #f1f5f9;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.course-details {
+  padding-top: 13px;
+  border-top: 1px solid #334155;
+}
+
+.course-details p {
+  margin: 9px 0;
+  color: #b6c2d2;
+  font-size: 13px;
+}
+
+.course-details strong {
+  color: #38bdf8;
+}
+
+.page-footer {
+  margin-top: 38px;
+  padding-top: 20px;
+  border-top: 1px solid #29364a;
+  color: #94a3b8;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+  .student-grid,
+  .course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .app-container {
+    padding: 40px 0;
+  }
+
+  .student-grid,
+  .content-card-grid,
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-card,
+  .content-card,
+  .course-card {
+    padding: 22px;
+  }
+}
